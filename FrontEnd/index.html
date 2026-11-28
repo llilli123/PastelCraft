@@ -1,59 +1,75 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>PastelCraft</title>
+    <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
     <header>
-        <h1>PastelCraft</h1>
+        <nav class="navbar">
+            <a href="#">Menú</a>
+            <a href="#">Contacto</a>
+        </nav>
+        <div class="contenedor-grid">
+            <img src="img/header.jpg" alt="Header Image" class="header-image">
+            <h1>PastelCraft</h1>
+        </div>
     </header>
+
     <main>
         <section class="Categoria">
             <article class="tarjeta">
-                    <div class="tarjeta-producto">
-                            <img src="img/pastelfresa.jpg" alt="Pastel de Fresa">
-                            <h3 class="nombre-producto">Pastel de Fresa </h3>
-                            <p class="descripcion-producto">El pastel de fresas es un postre icónico que consiste en capas de bizcocho, fresas frescas y crema batida, creando una armoniosa combinación de sabores y texturas. La presentación sencilla pero elegante del pastel de fresas lo convierte en una opción ideal tanto para ocasiones informales como formales.</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                        </div>
-                        <div>
-                            <img src="img/tiramisu.jpg" alt="Tiramisu">
-                            <h3 class="nombre-producto">Tiramisu</h3>
-                            <p class="descripcion-producto">El tiramisú es un postre italiano clásico, fácil de preparar y que no requiere horno. Se elabora alternando capas de bizcochos de soletilla empapados en café con una cremosa mezcla de queso mascarpone, azúcar y un toque de cacao en polvo. Ya sea como un postre sofisticado en un restaurante elegante o como un capricho rápido y satisfactorio en una cafetería, el tiramisú sigue siendo una opción predilecta para quienes buscan un toque de sofisticación italiana y una presentación elegante.</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                        </div>
-                        <div>
-                            <img src="img/cheesecake.jpg" alt="Cheesecake">
-                            <h3 class="nombre-producto">Cheesecake</h3>
-                            <p class="descripcion-producto">El cheesecake es un postre cremoso y delicioso que combina una base de galleta crujiente con un relleno suave y rico a base de queso crema. Su textura aterciopelada y su sabor dulce lo convierten en una opción popular para los amantes de los postres. Ya sea servido solo, con frutas frescas o con una cobertura de chocolate, el cheesecake es un clásico que nunca pasa de moda.</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                        </div>
-                        <div>
-                            <img src="img/redvelvet.jpg" alt="Red Velvet Cake">
-                            <h3 class="nombre-producto">Red Velvet Cake</h3>
-                            <p class="descripcion-producto">El pastel red velvet es conocido por su textura rica y húmeda, y su intenso color rojo, lo que lo convierte en una opción visualmente atractiva para diversos establecimientos comerciales, como panaderías, cafeterías y restaurantes.</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                        </div>
-                        <div>
-                            <img src="img/helada.jpg.jpeg" alt="Tarta helada">
-                            <h3 class="nombre-producto">Tarta helada</h3>
-                            <p class="descripcion-producto">El pastel helado es un postre congelado que combina los ricos sabores del helado con la textura del pastel, creando una experiencia deliciosa e irresistible. Las capas de pastel pueden variar desde un bizcocho suave hasta un rico pastel de chocolate, proporcionando una base sólida para las cremosas capas de helado.</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                        </div>
-                        <div>
-                            <img src="img/Tarta Selva Negra.jpg" alt="Tarta Selva Negra">
-                            <h3 class="nombre-producto">Tarta Selva Negra</h3>
-                            <p class="descripcion-producto">La tarta Selva Negra, también conocida como Schwarzwalder Kirschtorte en alemán, es un postre clásico y exquisito que se disfruta desde hace siglos. Sus ingredientes principales incluyen capas de bizcocho de chocolate, nata montada, relleno de cerezas y un generoso chorrito de licor de cereza (Kirschwasser).</p>
-                            <button type ="button" class="boton-detalles">Detalles</button>
-                    </article>
-                </section>
-            </section>
-        </main>
-        <footer>
-            <p>© 2024 Mi Sitio Web. Todos los derechos reservados.</p>  
-        </footer>
+                <div class="tarjeta-producto">
+                    <img src="img/pastelfresa.jpg" alt="Pastel de Fresa">
+                    <h3 class="nombre-producto">Pastel de Fresa</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">El pastel de fresas es un postre icónico que consiste en capas de bizcocho, fresas frescas y crema batida, creando una armoniosa combinación de sabores y texturas.</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="img/tiramisu.jpg" alt="Tiramisu">
+                    <h3 class="nombre-producto">Tiramisu</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">El tiramisú es un postre italiano clásico, fácil de preparar y que no requiere horno.</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="img/cheesecake.jpg" alt="Cheesecake">
+                    <h3 class="nombre-producto">Cheesecake</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">El cheesecake es un postre cremoso y delicioso que combina una base de galleta crujiente con un relleno suave y rico a base de queso crema.</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="img/Red Velvet Cake.jpg" alt="Red Velvet Cake">
+                    <h3 class="nombre-producto">Red Velvet Cake</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">El pastel red velvet es conocido por su textura rica y húmeda, y su intenso color rojo, lo que lo convierte en una opción visualmente atractiva para diversos establecimientos comerciales, como panaderías, cafeterías y restaurantes.</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="img/helada.jpg.jpeg" alt="Tarta helada">
+                    <h3 class="nombre-producto">Tarta helada</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">El pastel helado es un postre congelado que combina los ricos sabores del helado con la textura del pastel, creando una experiencia deliciosa e irresistible.</p>
+                </div>
+
+                <div class="tarjeta-producto">
+                    <img src="img/Tarta Selva Negra.jpg" alt="Tarta Selva Negra">
+                    <h3 class="nombre-producto">Tarta Selva Negra</h3>
+                    <button type="button" class="boton-detalles">Detalles</button>
+                    <p class="descripcion-producto">La tarta Selva Negra, también conocida como Schwarzwalder Kirschtorte en alemán, es un postre clásico y exquisito que se disfruta desde hace siglos.</p>
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <section id="footer-content">
+            <p>© 2026 PastelCraft. Todos los derechos reservados.</p>
+        </section>
+    </footer>
 </body>
 </html>
