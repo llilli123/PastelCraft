@@ -19,7 +19,7 @@ header, main, footer {
   margin: 0 auto 24px;
 }
 
-/* Menú */
+
 .navbar {
   display: flex;
   justify-content: space-between;
