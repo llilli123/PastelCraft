@@ -1,0 +1,11 @@
+:root{
+primary-color: #3498db;
+secondary-color: #2ecc71;
+tertiary-color: #e74c3c;
+}
+
+.tarjeta-contenedor {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
