@@ -1,35 +1,51 @@
-:root{
---primary-color: #805037;
---secondary-color: #594232;
---tertiary-color: #B4322B;
---quaternary-color: #4F2319;
---quinary-color: #E1C1B1;
-}
-
-
-body {
-margin: 0;
-font-family: var(--fuente);
-font-size: 16px; line-height: 1.5;
-color: var(--color-texto); background: var(--color-fondo);
-}
-
-
 #formulario {
     display: flex;
     flex-direction: column;
-    max-width: 400px;
-    margin: 0 auto;
+    gap: 6px;
+    max-width: 440px;
+    margin: 24px auto;
+    padding: 32px;
+    background-color: var(--card-surface);
+    border: 1px solid var(--bg-secundario);
+    border-radius: 16px;
+}
+
+#formulario h1 {
+    font-family: Georgia, serif;
+    font-size: 2rem;
+    margin: 0;
+}
+
+#formulario p {
+    color: var(--texto-suave);
+    margin: 0 0 12px;
+}
+
+#formulario label {
+    font-weight: 600;
+    margin-top: 8px;
+}
+
+#formulario input {
+    padding: 10px 12px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--texto-principal);
+    background-color: var(--bg-dominante);
+    border: 1px solid var(--bg-secundario);
+    border-radius: 10px;
+}
+
+#formulario input:focus {
+    outline: none;
+    border-color: var(--acento-principal);
+    background-color: var(--card-surface);
 }
 
 .btn-enviar {
-    background-color: var(--primary-color);
-    color: var(--quinary-color);
-    border: none;
-    padding: 10px 20px;
-    cursor: pointer;
-}
-
-.btn-enviar:hover {
-    background-color: var(--tertiary-color);
+    align-self: stretch;
+    margin-top: 16px;
+    padding: 12px 20px;
+    font-size: 1rem;
+    font-weight: 600;
 }
