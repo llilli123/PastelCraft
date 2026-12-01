@@ -1,143 +1,199 @@
-* {
-    box-sizing: border-box;
+:root {
+  --bg-dominante: #FAF4EC;
+  --card-surface: #FFFFFF;
+  --bg-secundario: #EDE0D1;
+  --texto-principal: #231915;
+  --texto-suave: #6E5D54;
+  --acento-principal: #7A341E;
+  --acento-hover: #5C2413;
 }
 
 body {
-    margin: 0;
-    min-height: 100vh;
-    background: #faf3ec;
-    font-family: Arial, sans-serif;
-    color: #2b2b2b;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 30px;
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, sans-serif;
+  line-height: 1.6;
+  background-color: var(--bg-dominante);
+  color: var(--texto-principal);
 }
 
-main {
-    width: 100%;
-    max-width: 1000px;
+header, main, footer {
+  max-width: 1000px;
+  margin: 0 auto 24px;
 }
 
-#product-ficha {
-    display: grid;
-    grid-template-columns: 1.1fr 1fr;
-    background: #fff;
-    border: 1px solid #eadbd0;
-    border-radius: 20px;
-    overflow: hidden;
-    box-shadow: 0 15px 40px rgba(123, 52, 32, 0.12);
-    min-height: 520px;
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 4px;
+  margin-bottom: 16px;
 }
 
-/* Imagen */
-.ficha-img {
-    background: #efe1d2;
+.navbar a {
+  color: var(--texto-principal);
+  text-decoration: none;
+  font-weight: 600;
 }
 
-#imagen {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
+.navbar a:hover {
+  color: var(--acento-principal);
 }
 
-/* Información */
-.ficha-info {
-    padding: 50px 45px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 16px;
+.navbar a.btn-nav {
+  background-color: var(--acento-principal);
+  color: #FFFFFF;
+  padding: 8px 18px;
+  border-radius: 999px;
 }
 
-.etiqueta {
-    align-self: flex-start;
-    background: #efe1d2;
-    color: #7b3420;
-    font-size: 12px;
-    font-weight: bold;
-    letter-spacing: 1px;
-    text-transform: uppercase;
-    padding: 6px 14px;
-    border-radius: 20px;
+.navbar a.btn-nav:hover {
+  background-color: var(--acento-hover);
 }
 
-#titulo {
-    font-family: Georgia, serif;
-    font-size: 38px;
-    margin: 0;
+.contenedor-grid {
+  position: relative;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: var(--bg-secundario);
 }
 
-#descripcion {
-    font-size: 16px;
-    line-height: 1.6;
-    color: #666;
-    margin: 0;
+.header-image {
+  display: block;
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
 }
 
-hr {
-    border: none;
-    border-top: 1px solid #eadbd0;
-    width: 100%;
-    margin: 6px 0;
+.contenedor-grid::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(237, 224, 209, 0.92) 0%, rgba(237, 224, 209, 0.55) 50%, transparent 100%);
 }
 
-.precio {
-    margin: 0;
-    font-size: 15px;
-    color: #888;
-    display: flex;
-    flex-direction: column;
-    gap: 4px;
+.hero-texto {
+  position: relative;
+  position: absolute;
+  top: 50%;
+  left: 36px;
+  transform: translateY(-50%);
+  z-index: 2;
+  max-width: 380px;
 }
 
-#precio {
-    font-family: Georgia, serif;
-    font-size: 34px;
-    font-weight: bold;
-    color: #7b3420;
+.contenedor-grid h1 {
+  font-family: Georgia, serif;
+  font-size: 2.5rem;
+  line-height: 1.15;
+  margin: 0 0 8px;
 }
 
-#comprar {
-    align-self: flex-start;
-    margin-top: 10px;
-    background: #7b3420;
-    color: #fff;
-    border: none;
-    border-radius: 30px;
-    padding: 14px 40px;
-    font-size: 16px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background 0.2s, transform 0.2s;
+.hero-texto p {
+  margin: 0;
+  color: var(--texto-suave);
 }
 
-#comprar:hover {
-    background: #5e2617;
-    transform: translateY(-2px);
+.tarjeta {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
-/* Celular */
+.tarjeta-producto {
+  background: var(--card-surface);
+  border: 1px solid var(--bg-secundario);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.tarjeta-producto img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.info-producto {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.nombre-producto {
+  font-family: Georgia, serif;
+  margin: 0 0 8px;
+}
+
+.descripcion-producto {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+  margin: 0 0 16px;
+  flex-grow: 1;
+}
+
+img {
+  max-width: 100%;
+}
+
+button, .boton-detalles {
+  align-self: flex-start;
+  background: var(--acento-principal);
+  color: #FFFFFF;
+  border: 0;
+  border-radius: 999px;
+  padding: 8px 18px;
+  cursor: pointer;
+}
+
+button:hover, .boton-detalles:hover {
+  background: var(--acento-hover);
+}
+
+#footer-content {
+  background: var(--bg-secundario);
+  color: var(--texto-principal);
+  text-align: center;
+  padding: 16px;
+  border-radius: 12px;
+}
+
+#footer-content p {
+  margin: 0;
+}
+
+#formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.btn-enviar {
+  background-color: var(--acento-principal);
+  color: #FFFFFF;
+  border: none;
+  border-radius: 999px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.btn-enviar:hover {
+  background-color: var(--acento-hover);
+}
+
 @media (max-width: 768px) {
-    body {
-        padding: 16px;
-    }
+  .tarjeta {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
 
-    #product-ficha {
-        grid-template-columns: 1fr;
-        min-height: auto;
-    }
-
-    .ficha-img {
-        height: 280px;
-    }
-
-    .ficha-info {
-        padding: 28px 24px;
-    }
-
-    #titulo {
-        font-size: 28px;
-    }
+@media (max-width: 520px) {
+  .tarjeta {
+    grid-template-columns: 1fr;
+  }
 }
