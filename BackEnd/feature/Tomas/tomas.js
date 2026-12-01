@@ -1,76 +1,88 @@
 //Variables del catalogo de productos
-let Productos = "src/BackEnd/feature/Junior/junior.js";
-const Nombre = document.getElementById("Nombre");
-const Precio = document.getElementById("Precio");
-const detalles = document.getElementById("detalles");
-const PastelFresa = document.getElementById("PastelFresa");
-const Tiramisu = document.getElementById("Tiramisu");
-const Cheesecake = document.getElementById("Cheesecake");
-const redvelvetCake = document.getElementById("redvelvetCake");
-const TartaHelada = document.getElementById("TartaHelada");
-const TartaSelvaNegra = document.getElementById("TartaSelvaNegra");
+import { PastelFresa, Tiramisu, Cheesecake, redvelvetCake, TartaHelada, TartaSelvaNegra  } from "../Junior/junior.js";
 
-//Variables del formulario
+
+const detalles1 = document.getElementById('PastelFresa');
+
+
+const detalles2 = document.getElementById('Tiramisu');
+
+
+const detalles3 = document.getElementById('Cheesecake');
+
+
+const detalles4 = document.getElementById('redvelvetCake');
+
+
+const detalles5 = document.getElementById('TartaHelada');
+
+
+const detalles6 = document.getElementById('TartaSelvaNegra');
+
+
+const btnPastelFresa = document.getElementById('btnPastelFresa');
+const btnTiramisu = document.getElementById('btnTiramisu');
+const btnCheesecake = document.getElementById('btnCheesecake');
+const btnredvelvetCake = document.getElementById('btnredvelvetCake');
+const btnTartaHelada = document.getElementById('btnTartaHelada');
+const btnTartaSelvaNegra = document.getElementById('btnTartaSelvaNegra');
+
+
+
+
+
+
 
 //Funcion para agregar productos al catalogo
 
-function agregarPastelFresa() {
+function agregarPastelFresa(producto) {
 
-   Productos.PastelFresa.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles1.textContent = producto.detalles;
+
+    return producto;
 }
 
-function agregarTiramisu() {
+function agregarTiramisu(producto) {
 
-   Productos.Tiramisu.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles2.textContent = producto.detalles;
+    
+    return producto;
+  
 }
 
-function agregarCheesecake() {
+function agregarCheesecake(producto) {
 
-   Productos.Cheesecake.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles3.textContent = producto.detalles;
+
+    return producto;
 }
 
-function agregarredvelvetCake() {
+function agregarredvelvetCake(producto) {
 
-   Productos.redvelvetCake.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles4.textContent = producto.detalles;
+
+    return producto;
 }
 
-function agregarTartaHelada() {
+function agregarTartaHelada(producto) {
 
-   Productos.TartaHelada.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles5.textContent = producto.detalles;
+
+    return producto;
 }
 
-function agregarTartaSelvaNegra() {
+function agregarTartaSelvaNegra(producto) {
 
-   Productos.TartaSelvaNegra.forEach((producto) => {
-    Nombre.textContent = producto.Nombre;
-    Precio.value = producto.Precio;
-    detalles.textContent = producto.detalles;
-  });
+    detalles6.textContent = producto.detalles;
+
+    return producto;
 }
 
-PastelFresa.addEventListener("click", agregarPastelFresa);
-Tiramisu.addEventListener("click", agregarTiramisu);
-Cheesecake.addEventListener("click", agregarCheesecake);
-redvelvetCake.addEventListener("click", agregarredvelvetCake);
-TartaHelada.addEventListener("click", agregarTartaHelada);
-TartaSelvaNegra.addEventListener("click", agregarTartaSelvaNegra);
+
+
+btnPastelFresa.addEventListener("click",() => agregarPastelFresa(PastelFresa));
+btnTiramisu.addEventListener("click", () => agregarTiramisu(Tiramisu));
+btnCheesecake.addEventListener("click", () => agregarCheesecake(Cheesecake));
+btnredvelvetCake.addEventListener("click", () => agregarredvelvetCake(redvelvetCake));
+btnTartaHelada.addEventListener("click", () => agregarTartaHelada(TartaHelada));
+btnTartaSelvaNegra.addEventListener("click", () => agregarTartaSelvaNegra(TartaSelvaNegra));
