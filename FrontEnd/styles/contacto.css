@@ -1,3 +1,11 @@
+:root{
+--primary-color: #805037;
+--secondary-color: #594232;
+--tertiary-color: #B4322B;
+--quaternary-color: #4F2319;
+--quinary-color: #E1C1B1;
+}
+
 #formulario {
     display: flex;
     flex-direction: column;
