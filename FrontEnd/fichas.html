@@ -2,21 +2,38 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ficha de Producto</title>
-    <link rel="stylesheet" href="styles/styles.css">
+    <title>Ficha | PastelCraft</title>
+    <link rel="stylesheet" href="/FrontEnd/styles/fichas.css">
 </head>
 <body>
+    <header class="barra">
+        <a href="menu.html" class="volver">Menú</a>
+        <a href="#" class="contacto">Contacto</a>
+    </header>
+
     <main>
-        <article id="product-ficha">
-            <h2 id="titulo"></h2>
-            <picture>
-                <source srcset="foto.webp" type="image/webp">
-                <img src="foto.jpg" alt="Imagen del producto" id="imagen">
-            </picture>
-            <p id="descripcion"></p>
-            <p id="precio">Precio:</p>
-        </article>
+        <section id="product-ficha">
+            <div class="ficha-img">
+                <img id="imagen" src="" alt="">
+            </div>
+
+            <div class="ficha-info">
+                <span class="etiqueta">PastelCraft</span>
+
+                <h1 id="titulo"></h1>
+
+                <p id="descripcion"></p>
+
+                <div class="precio">
+                    <span class="precio-label">Precio</span>
+                    <span id="precio"></span>
+                </div>
+
+                <button id="comprar">Comprar</button>
+            </div>
+        </section>
     </main>
+
+    <footer class="pie">© 2026 PastelCraft. Todos los derechos reservados.</footer>
 </body>
 </html>
