@@ -1,0 +1,143 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: #faf3ec;
+    font-family: Arial, sans-serif;
+    color: #2b2b2b;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+main {
+    width: 100%;
+    max-width: 1000px;
+}
+
+#product-ficha {
+    display: grid;
+    grid-template-columns: 1.1fr 1fr;
+    background: #fff;
+    border: 1px solid #eadbd0;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(123, 52, 32, 0.12);
+    min-height: 520px;
+}
+
+/* Imagen */
+.ficha-img {
+    background: #efe1d2;
+}
+
+#imagen {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Información */
+.ficha-info {
+    padding: 50px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+}
+
+.etiqueta {
+    align-self: flex-start;
+    background: #efe1d2;
+    color: #7b3420;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+#titulo {
+    font-family: Georgia, serif;
+    font-size: 38px;
+    margin: 0;
+}
+
+#descripcion {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #666;
+    margin: 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eadbd0;
+    width: 100%;
+    margin: 6px 0;
+}
+
+.precio {
+    margin: 0;
+    font-size: 15px;
+    color: #888;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+#precio {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: bold;
+    color: #7b3420;
+}
+
+#comprar {
+    align-self: flex-start;
+    margin-top: 10px;
+    background: #7b3420;
+    color: #fff;
+    border: none;
+    border-radius: 30px;
+    padding: 14px 40px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+#comprar:hover {
+    background: #5e2617;
+    transform: translateY(-2px);
+}
+
+/* Celular */
+@media (max-width: 768px) {
+    body {
+        padding: 16px;
+    }
+
+    #product-ficha {
+        grid-template-columns: 1fr;
+        min-height: auto;
+    }
+
+    .ficha-img {
+        height: 280px;
+    }
+
+    .ficha-info {
+        padding: 28px 24px;
+    }
+
+    #titulo {
+        font-size: 28px;
+    }
+}
