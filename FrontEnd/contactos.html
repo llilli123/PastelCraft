@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto | PastelCraft</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/contacto.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <a href="index.html">Menú</a>
+            <a href="contactos.html" class="btn-nav">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h1>Contáctanos</h1>
+            <p>Por favor, completa el siguiente formulario para ponerte en contacto con nosotros.</p>
+
+            <label for="Nombre">Nombre</label>
+            <input id="Nombre" name="nombre" type="text" placeholder="Tu nombre" required minlength="3" maxlength="60">
+
+            <label for="Correo">Correo</label>
+            <input id="Correo" name="correo" type="email" placeholder="correo@ejemplo.com" required autocomplete="email">
+
+            <label for="Telefono">Teléfono</label>
+            <input id="Telefono" name="telefono" type="tel" placeholder="809-000-0000" required minlength="10" maxlength="15">
+
+            <button class="btn-enviar" type="button" onclick="enviarFormulario()">Enviar</button>
+        </section>
+    </main>
+
+    <footer>
+        <section id="footer-content">
+            <p>© 2026 PastelCraft. Todos los derechos reservados.</p>
+        </section>
+    </footer>
+
+    <script src="logic.js"></script>
+</body>
+</html>
+
